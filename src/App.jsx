@@ -877,9 +877,9 @@ export default function App() {
 
           <div style={{ marginTop: "auto", padding: "20px 12px 24px" }}>
             <div style={{ padding: "12px 14px", background: "rgba(255,255,255,0.06)", borderRadius: 10, marginBottom: 10, display: "flex", alignItems: "center", gap: 10 }}>
-              <div style={{ width: 34, height: 34, background: COLORS.gold, borderRadius: 8, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13, fontWeight: 800, color: COLORS.darkGreen }}>AR</div>
+              <div style={{ width: 34, height: 34, background: COLORS.gold, borderRadius: 8, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13, fontWeight: 800, color: COLORS.darkGreen }}>AI</div>
               <div>
-                <div style={{ color: COLORS.white, fontSize: 13, fontWeight: 700 }}>Admin Razif</div>
+                <div style={{ color: COLORS.white, fontSize: 13, fontWeight: 700 }}>Admin Iman</div>
                 <div style={{ color: "rgba(255,255,255,0.4)", fontSize: 11 }}>Super Administrator</div>
               </div>
             </div>
@@ -909,7 +909,7 @@ export default function App() {
               </button>
               <div style={{ display: "flex", alignItems: "center", gap: 8, cursor: "pointer" }}>
                 <div style={{ width: 32, height: 32, background: COLORS.darkGreen, borderRadius: 8, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, fontWeight: 800, color: COLORS.white }}>AR</div>
-                <span style={{ fontSize: 13, fontWeight: 600, color: COLORS.gray700 }}>Admin Razif</span>
+                <span style={{ fontSize: 13, fontWeight: 600, color: COLORS.gray700 }}>Admin Iman</span>
                 <ChevronDown size={14} color={COLORS.gray400} />
               </div>
             </div>
